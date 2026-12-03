@@ -6,6 +6,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 This project translates Agent-Based Model (ABM) research papers into modular Rust simulations using a Discrete Event Simulation (DES) framework. The goal is to recreate economic and social simulation models from academic literature (e.g., Axelrod's cooperation models, Kirman & Vriend's fish market, zero-intelligence traders) as concrete, runnable implementations.
 
+## Emergent systems
+
+Each simulation is an emergent system, so the Commons' Emergent systems Guide applies. A paper's own rules and parameters are the model's rules and substrate, and encoding them is right. A mechanism or parameter the paper doesn't give, added or tuned so that a phenomenon the paper reports appears, is what the Guide's first Stance rules out: look for the cause in the rules and the substrate instead.
+
+@~/.claude/commons/guides/emergent-systems.md
+
 ## Quick Start
 
 ```bash
