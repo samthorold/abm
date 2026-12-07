@@ -1,5 +1,7 @@
 # rs-des
 
+> **Retired (December 2026).** This repo is no longer developed and is kept read-only as a record of the finished paper replications. The Lloyd's insurance market work continues in [rinsanity](https://github.com/samthorold/rinsanity).
+
 A Rust-based Discrete Event Simulation (DES) framework for translating Agent-Based Model (ABM) research papers into runnable simulations.
 
 ## Quick Start
